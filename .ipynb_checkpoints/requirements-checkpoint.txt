@@ -1,3 +1,0 @@
-pip install gymnasium
-! pip install "gymnasium[toy-text]"
- pip install --upgrade pip
